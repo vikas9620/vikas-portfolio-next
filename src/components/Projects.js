@@ -106,7 +106,6 @@ export default function Projects() {
       <p className="section-sub">
         A selection of projects that demonstrate my full-stack capabilities and design thinking.
       </p>
-
       <div className="projects-grid">
         {projects.map((p, i) => (
           <div key={i} className="project-card reveal" onClick={() => setActive(p)}>
