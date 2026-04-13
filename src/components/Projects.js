@@ -3,6 +3,22 @@ import React, { useState } from "react";
 
 const projects = [
   {
+    emoji: "🥢",
+    tag: "Full Stack - MERN",
+    title: "Bamboo Bowl | Cloud Kitchen OS",
+    desc: "Multi-role food ordering platform built on the MERN stack with separate experiences for customers, kitchen staff, delivery partners, and admins.",
+    features: [
+      "Customer app with browse, cart, coupon, and order tracking flows",
+      "Kitchen dashboard for ticketing, prep status, and inventory cues",
+      "Delivery console for pickup assignment, live status, and proof of delivery",
+      "Admin back office for menus, pricing, promo rules, and role management",
+      "Realtime updates via REST/WS style APIs and centralized MongoDB",
+      "Deployed to Vercel for the frontend with Node/Express API tier",
+    ],
+    stack: ["MongoDB", "Express", "React", "Node.js", "JWT Auth"],
+    link: "https://cloudkitchen-seven.vercel.app/",
+  },
+  {
     emoji: "💥", tag: "Full Stack · MERN · AWS",
     title: "ClutchPulse | Esports Tournament Platform",
     desc: "Built ClutchPulse, a full-stack esports platform with secure payments (Razorpay), AWS deployment, and real-time tournament management.",
